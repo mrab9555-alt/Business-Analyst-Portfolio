@@ -27,7 +27,6 @@ Modeled as a 4-lane swimlane diagram in Draw.io (`Customer`, `Order & Inventory`
 | **On-Time Carrier Handoff Rate (%)** | `(Orders Handed Over Before Cutoff / Total Packed Orders) * 100` | Increase | Illustrative assumption only |
 | **Wrong Delivery & Return / RTO Rate (%)** | `(Wrong Delivery + RTO/Return Orders / Total Dispatched Orders) * 100` | Decrease | Illustrative assumption only |
 | **SOP & User Guide Adoption Rate (%)** | `(Onboarded Users/Staff / Total Target Users/Staff) * 100` | Increase | Illustrative assumption only |
-
 ## Deliverables in This Folder
-* `AS-IS_Order_Fulfilment_Process.png` — 4-lane AS-IS swimlane process map (Draw.io)
-* `Project_02_Order_Fulfilment_KPI_Tracker.xlsx` — Downloadable Excel workbook containing the RCA Matrix and KPI Framework
+* [AS-IS_Order_Fulfilment_Process.png](./AS-IS_Order_Fulfilment_Process.png) — 4-lane AS-IS swimlane process map (Draw.io)
+* [Project_02_Order_Fulfilment_KPI_Tracker.xlsx](./Project_02_Order_Fulfilment_KPI_Tracker.xlsx) — Downloadable Excel workbook containing `Bottleneck_RCA_Matrix` and `KPI_Framework` tabs *(all operational/impact figures are illustrative assumptions)*[cite: 7]

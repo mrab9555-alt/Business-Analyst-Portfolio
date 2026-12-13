@@ -14,7 +14,7 @@ Hello and welcome! I am an aspiring **Business Analyst** focused on turning raw 
 * **Tools:** Excel, SQL, Power BI *(process & KPI framework modeled in spreadsheets & Draw.io)*
 * **Highlights:** Mapped the end-to-end order fulfilment flow with focus on **post-picking to delivery** delays; identified root causes around **order prioritization/sequencing** and **unclear UI / pincode & technical validation**, paired with TO-BE workflow standardization, user guides/tutorials, and RCA/KPI tracking *(all operational & impact figures are illustrative assumptions)*.
 * **Project Folder:** [View Project 2 Files](./project-02-ecommerce-order-fulfilment/)
-* **AS-IS Process Diagram:** [View AS-IS Swimlane Diagram](./project-02-ecommerce-order-fulfilment/AS-IS_Order_Fulfilment_Process.png)
+* **AS-IS Process Diagram:** [View AS-IS Swimlane Diagram](./project-02-ecommerce-order-fulfilment/AS-IS_Order_Fulfilment_Process.drawio(1).png)
 * **KPI & RCA Tracker (.xlsx):** [Download KPI & RCA Tracker](./project-02-ecommerce-order-fulfilment/Project_02_Order_Fulfilment_KPI_Tracker.xlsx)
 
 ### 3. Online Order Management System — Business Requirements & Product Analysis

@@ -10,23 +10,24 @@ End-to-end business process analysis of an e-commerce order fulfilment workflow 
 
 > **Note on Data & Assumptions:** All operational timings, volumes, delay windows, and expected impact figures referenced in this analysis are **illustrative assumptions** created for process modeling and portfolio demonstration—not live or actual company data.
 
-## AS-IS Workflow & Bottlenecks
-* **4-Lane Swimlane Map:** Modeled in Draw.io across `Customer`, `Order & Inventory`, `Warehouse Team`, and `Courier / Logistics Partner`.
-* **Key Delay Window:** Delays occur primarily between **picking completion and delivery**.
-* **Root Causes Identified:**
-  * **Lack of Order / Sequencing:** Missing order prioritization and structured activity handoffs from picking through dispatch and delivery.
-  * **Unclear UI & Technical / Pincode Issues:** Confusing UI and technical/pincode validation gaps leading to address/pincode errors, wrong deliveries, and returns/RTO.
+## AS-IS Workflow & Bottleneck RCA Matrix
+Modeled as a 4-lane swimlane diagram in Draw.io (`Customer`, `Order & Inventory`, `Warehouse Team`, `Courier / Logistics Partner`). Delays occur primarily between **picking completion and delivery**.
 
-## TO-BE Recommendations
-1. **Standardize Post-Picking to Delivery Flow:** Define the proper sequence and process for each activity from picking to delivery so handoffs and prioritization are consistent.
-2. **User Guides & Tutorials:** Provide clear user guides and walkthrough tutorials to support user education and make the process practical and effective.
+| Process Stage | Delay Symptoms | Root Cause | TO-BE Recommendations | Expected Impact (Illustrative Assumptions) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Post Picking & Packing** | Delays after picking; orders waiting in queue | Lack of order prioritization & activity sequencing | Standardize post-picking to delivery order + FIFO/SLA queue | Faster post-pick turnaround |
+| **Dispatch & Carrier Handoff** | Daily courier cutoff misses; packed orders sitting idle | Lack of order / uncoordinated handoff sequence | Step-by-step dispatch SOP + cutoff alerts + user guide | Higher on-time carrier handoff |
+| **Checkout Verification & Delivery** | Wrong delivery, address/pincode issues & returns/RTO | Unclear UI + technical / pincode validation issues | Clearer UI & pincode/technical validation + user tutorials | Lower wrong delivery & return/RTO rate |
 
-## Key Performance Indicators (KPIs)
-* **Post-Pick to Delivery Lead Time** *(Target direction: Decrease — illustrative assumption)*
-* **On-Time Carrier Handoff Rate (%)** *(Target direction: Increase — illustrative assumption)*
-* **Wrong Delivery & Return / RTO Rate (%)** *(Target direction: Decrease — illustrative assumption)*
-* **SOP & User Guide Adoption Rate (%)** *(Target direction: Increase — illustrative assumption)*
+## Key Performance Indicators (KPI Framework)
 
-## Deliverables
-* AS-IS Swimlane Diagram (Draw.io / exported image)
-* KPI & RCA Tracker (`Project_02_Order_Fulfilment_KPI_Tracker` in Google Sheets)
+| KPI Name | Formula / Definition | Target Direction | Baseline & Target (Illustrative Assumption) |
+| :--- | :--- | :--- | :--- |
+| **Post-Pick to Delivery Lead Time** | `Avg(Delivery Timestamp - Pick Completion Timestamp)` | Decrease | Illustrative assumption only |
+| **On-Time Carrier Handoff Rate (%)** | `(Orders Handed Over Before Cutoff / Total Packed Orders) * 100` | Increase | Illustrative assumption only |
+| **Wrong Delivery & Return / RTO Rate (%)** | `(Wrong Delivery + RTO/Return Orders / Total Dispatched Orders) * 100` | Decrease | Illustrative assumption only |
+| **SOP & User Guide Adoption Rate (%)** | `(Onboarded Users/Staff / Total Target Users/Staff) * 100` | Increase | Illustrative assumption only |
+
+## Deliverables in This Folder
+* `AS-IS_Order_Fulfilment_Process.png` — 4-lane AS-IS swimlane process map (Draw.io)
+* `Project_02_Order_Fulfilment_KPI_Tracker.xlsx` — Downloadable Excel workbook containing the RCA Matrix and KPI Framework

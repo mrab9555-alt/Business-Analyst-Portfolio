@@ -18,5 +18,6 @@ Hello and welcome! I am an aspiring **Business Analyst** focused on turning raw 
 * **KPI & RCA Tracker (.xlsx):** [Download KPI & RCA Tracker](./project-02-ecommerce-order-fulfilment/Project_02_Order_Fulfilment_KPI_Tracker.xlsx)
 
 ### 3. Online Order Management System — Business Requirements & Product Analysis
-* **Tools:** Excel, Draw.io, Google Docs, Jira
-* **Status:** Planned
+* **Tools:** Google Sheets (BRD, User Stories, RTM & UAT), Draw.io
+* **Project Folder:** [View Project 3 Files & Artifacts](./project-03-oms-requirements/)
+* **Status:** Completed

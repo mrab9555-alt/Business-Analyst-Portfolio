@@ -18,7 +18,10 @@ Hello and welcome! I am an aspiring **Business Analyst** focused on turning raw 
 * **KPI & RCA Tracker (.xlsx):** [Download KPI & RCA Tracker](./project-02-ecommerce-order-fulfilment/Project_02_Order_Fulfilment_KPI_Tracker.xlsx)
 
 ### 3. Online Order Management System — Business Requirements & Product Analysis
-* **Tools:** Google Sheets (BRD, User Stories, RTM & UAT), Draw.io
-* **OML UML Diagram:** [View Chart](OMLUMLL.drawio.png)
-* * *OMS Requirement & OTM:** [View Spreadsheet](Project_03_OMS_Requirements_and_RTM.xlsx)
+* **Tools:** Excel / Google Sheets, Draw.io
 * **Status:** Completed
+* **Project Folder:** [View Project 3 Files & Artifacts](./project-03-oms-requirements/)
+* **Requirements & RTM Spreadsheet:** [Open Project_03_OMS_Requirements_and_RTM](./project-03-oms-requirements/Project_03_OMS_Requirements_and_RTM.xlsx)
+* **Order Lifecycle Diagram:**
+
+![OMS Order Lifecycle Flow](./project-03-oms-requirements/Project_03_OMS_Order_Lifecycle_Flow.png)

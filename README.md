@@ -24,4 +24,4 @@ Hello and welcome! I am an aspiring **Business Analyst** focused on turning raw 
 * **Requirements & RTM Spreadsheet:** [Open Project_03_OMS_Requirements_and_RTM](./project-03-oms-requirements/Project_03_OMS_Requirements_and_RTM.xlsx)
 * **Order Lifecycle Diagram:**
 
-![OMS Order Lifecycle Flow](./project-03-oms-requirements/Project_03_OMS_Order_Lifecycle_Flow.png)
+![OMS Order Lifecycle Flow](OMLUMLL.drawio.png)

@@ -19,5 +19,6 @@ Hello and welcome! I am an aspiring **Business Analyst** focused on turning raw 
 
 ### 3. Online Order Management System — Business Requirements & Product Analysis
 * **Tools:** Google Sheets (BRD, User Stories, RTM & UAT), Draw.io
-* **Project Folder:** [View Project 3 Files & Artifacts](./project-03-oms-requirements/)
+* **OML UML Diagram:** [View Chart](OMLUMLL.drawio.png)
+* * *OMS Requirement & OTM:** [View Spreadsheet](OMLUMLL.drawio.png)
 * **Status:** Completed
